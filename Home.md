@@ -1,0 +1,2 @@
+Welcome to the meaningful-verdeverzi wiki!
+a social platform that help people in neighborhoods or cityparts to create and grow their own communities and organize different activities, meet-ups, projects . 
